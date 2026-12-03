@@ -12,5 +12,6 @@ This repository is a to show my projects that i work on.
 3. sonora music
 - CODE : https://github.com/Savage404E/sonora
 - LIVE : https://savage404e.github.io/sonora/
-4. NOTES
-- VISIT : https://github.com/Savage404E/NOTES
+4. web-apps website
+- CODE : https://github.com/Savage404E/web-apps
+- VISIT : https://savage404e.github.io/web-apps/

@@ -15,6 +15,3 @@ This repository is a to show my projects that i work on.
 5. web-apps website
 - CODE : https://github.com/Savage404E/web-apps
 - LIVE : https://savage404e.github.io/web-apps/
-6. Tunewell (rs)
-- https://github.com/Savage404E/tunewell
-- LIVE : 

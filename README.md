@@ -13,5 +13,5 @@ This repository is a to show my projects that i work on.
 - CODE : https://github.com/Savage404E/sonora
 - LIVE : https://savage404e.github.io/sonora/
 5. web-apps website
-- CODE : https://github.com/Savage404E/web-apps
-- LIVE : https://savage404e.github.io/web-apps/
+- CODE : https://github.com/Savage404E/webapps
+- LIVE : https://savage404e.github.io/webapps/
